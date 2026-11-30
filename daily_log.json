@@ -1,5 +1,120 @@
 [
   {
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30 18:10 UTC",
+    "regime": "Bullish",
+    "portfolio_value": 990.14,
+    "cash": 438.02,
+    "total_pnl": -9.86,
+    "open_positions": 4,
+    "win_rate": 0.3676,
+    "closed_today": [
+      {
+        "ticker": "VUSA.L",
+        "asset_type": "etf",
+        "direction": "short",
+        "entry_date": "2026-11-20",
+        "exit_date": "2026-11-30",
+        "entry_price": 103.3,
+        "exit_price": 106.77,
+        "units": 3,
+        "pnl": -10.41,
+        "return": -0.0336,
+        "exit_reason": "Stop-loss",
+        "ml_score": 0.1033
+      },
+      {
+        "ticker": "IWDA.AS",
+        "asset_type": "etf",
+        "direction": "short",
+        "entry_date": "2026-11-20",
+        "exit_date": "2026-11-30",
+        "entry_price": 123.96,
+        "exit_price": 128.65,
+        "units": 2,
+        "pnl": -9.38,
+        "return": -0.0378,
+        "exit_reason": "Stop-loss",
+        "ml_score": 0.1855
+      }
+    ],
+    "opened_today": [
+      {
+        "ticker": "BTC-USD",
+        "direction": "long",
+        "price": 58563.7188,
+        "units": 0.00560947,
+        "ml_score": 0.7092
+      },
+      {
+        "ticker": "BNB-USD",
+        "direction": "long",
+        "price": 549.95,
+        "units": 0.39823199,
+        "ml_score": 0.6868
+      }
+    ],
+    "actions": [
+      {
+        "action": "CLOSE",
+        "ticker": "VUSA.L",
+        "direction": "short",
+        "pnl": -10.41,
+        "return": -0.0336,
+        "exit_reason": "Stop-loss",
+        "exit_price": 106.77
+      },
+      {
+        "action": "CLOSE",
+        "ticker": "IWDA.AS",
+        "direction": "short",
+        "pnl": -9.38,
+        "return": -0.0378,
+        "exit_reason": "Stop-loss",
+        "exit_price": 128.65
+      },
+      {
+        "action": "HOLD",
+        "ticker": "WMT",
+        "direction": "short",
+        "unrealised_pnl": 3.87,
+        "days_held": 6
+      },
+      {
+        "action": "HOLD",
+        "ticker": "CVX",
+        "direction": "short",
+        "unrealised_pnl": 0.74,
+        "days_held": 3
+      },
+      {
+        "action": "OPEN",
+        "ticker": "BTC-USD",
+        "direction": "long",
+        "entry_price": 58563.7188,
+        "units": 0.00560947,
+        "stop": 56806.8072,
+        "tp": 62077.5419,
+        "ml_score": 0.7092
+      },
+      {
+        "action": "OPEN",
+        "ticker": "BNB-USD",
+        "direction": "long",
+        "entry_price": 549.95,
+        "units": 0.39823199,
+        "stop": 533.4515,
+        "tp": 582.947,
+        "ml_score": 0.6868
+      }
+    ],
+    "signals_summary": {
+      "buys": 2,
+      "shorts": 0,
+      "watches": 17
+    }
+  },
+  {
     "date": "2026-11-27",
     "timestamp": "2026-11-27 16:00 UTC",
     "regime": "Bearish",

@@ -1,27 +1,7 @@
 {
   "start_capital": 1000,
-  "cash": 1005.3244634492848,
+  "cash": 438.015374548824,
   "open_positions": {
-    "VUSA.L": {
-      "direction": "short",
-      "entry_price": 103.3,
-      "units": 3,
-      "stop": 106.399,
-      "tp": 97.102,
-      "entry_date": "2026-11-20",
-      "ml_score": 0.1033,
-      "asset_type": "etf"
-    },
-    "IWDA.AS": {
-      "direction": "short",
-      "entry_price": 123.96,
-      "units": 2,
-      "stop": 127.6788,
-      "tp": 116.5224,
-      "entry_date": "2026-11-20",
-      "ml_score": 0.1855,
-      "asset_type": "etf"
-    },
     "WMT": {
       "direction": "short",
       "entry_price": 131.665,
@@ -41,6 +21,26 @@
       "entry_date": "2026-11-27",
       "ml_score": 0.2548,
       "asset_type": "stock"
+    },
+    "BTC-USD": {
+      "direction": "long",
+      "entry_price": 58563.7188,
+      "units": 0.00560947,
+      "stop": 56806.8072,
+      "tp": 62077.5419,
+      "entry_date": "2026-11-30",
+      "ml_score": 0.7092,
+      "asset_type": "crypto"
+    },
+    "BNB-USD": {
+      "direction": "long",
+      "entry_price": 549.95,
+      "units": 0.39823199,
+      "stop": 533.4515,
+      "tp": 582.947,
+      "entry_date": "2026-11-30",
+      "ml_score": 0.6868,
+      "asset_type": "crypto"
     }
   },
   "closed_trades": [
@@ -967,8 +967,36 @@
       "return": -0.0327,
       "exit_reason": "Stop-loss",
       "ml_score": 0.2212
+    },
+    {
+      "ticker": "VUSA.L",
+      "asset_type": "etf",
+      "direction": "short",
+      "entry_date": "2026-11-20",
+      "exit_date": "2026-11-30",
+      "entry_price": 103.3,
+      "exit_price": 106.77,
+      "units": 3,
+      "pnl": -10.41,
+      "return": -0.0336,
+      "exit_reason": "Stop-loss",
+      "ml_score": 0.1033
+    },
+    {
+      "ticker": "IWDA.AS",
+      "asset_type": "etf",
+      "direction": "short",
+      "entry_date": "2026-11-20",
+      "exit_date": "2026-11-30",
+      "entry_price": 123.96,
+      "exit_price": 128.65,
+      "units": 2,
+      "pnl": -9.38,
+      "return": -0.0378,
+      "exit_reason": "Stop-loss",
+      "ml_score": 0.1855
     }
   ],
   "created": "2026-05-14",
-  "last_run": "2026-11-27 16:00 UTC"
+  "last_run": "2026-11-30 18:10 UTC"
 }
