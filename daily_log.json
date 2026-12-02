@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02 01:00 UTC",
+    "regime": "Bearish",
+    "portfolio_value": NaN,
+    "cash": 438.02,
+    "total_pnl": NaN,
+    "open_positions": 4,
+    "win_rate": 0.3676,
+    "closed_today": [],
+    "opened_today": [],
+    "actions": [
+      {
+        "action": "HOLD",
+        "ticker": "WMT",
+        "direction": "short",
+        "unrealised_pnl": NaN,
+        "days_held": 8
+      },
+      {
+        "action": "HOLD",
+        "ticker": "CVX",
+        "direction": "short",
+        "unrealised_pnl": NaN,
+        "days_held": 5
+      },
+      {
+        "action": "HOLD",
+        "ticker": "BTC-USD",
+        "direction": "long",
+        "unrealised_pnl": 6.48,
+        "days_held": 2
+      },
+      {
+        "action": "HOLD",
+        "ticker": "BNB-USD",
+        "direction": "long",
+        "unrealised_pnl": 6.42,
+        "days_held": 2
+      }
+    ],
+    "signals_summary": {
+      "buys": 0,
+      "shorts": 0,
+      "watches": 0
+    }
+  },
+  {
     "date": "2026-11-30",
     "timestamp": "2026-11-30 18:10 UTC",
     "regime": "Bullish",
