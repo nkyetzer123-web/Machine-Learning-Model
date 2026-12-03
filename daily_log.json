@@ -1,5 +1,70 @@
 [
   {
+    "date": "2026-12-03",
+    "timestamp": "2026-12-03 06:05 UTC",
+    "regime": "Bullish",
+    "portfolio_value": 981.01,
+    "cash": 78.77,
+    "total_pnl": -18.99,
+    "open_positions": 5,
+    "win_rate": 0.3676,
+    "closed_today": [],
+    "opened_today": [
+      {
+        "ticker": "UNH",
+        "direction": "long",
+        "price": 359.25,
+        "units": 1,
+        "ml_score": 0.7547
+      }
+    ],
+    "actions": [
+      {
+        "action": "HOLD",
+        "ticker": "WMT",
+        "direction": "short",
+        "unrealised_pnl": 10.05,
+        "days_held": 9
+      },
+      {
+        "action": "HOLD",
+        "ticker": "CVX",
+        "direction": "short",
+        "unrealised_pnl": -1.62,
+        "days_held": 6
+      },
+      {
+        "action": "HOLD",
+        "ticker": "BTC-USD",
+        "direction": "long",
+        "unrealised_pnl": -9.84,
+        "days_held": 3
+      },
+      {
+        "action": "HOLD",
+        "ticker": "BNB-USD",
+        "direction": "long",
+        "unrealised_pnl": -3.11,
+        "days_held": 3
+      },
+      {
+        "action": "OPEN",
+        "ticker": "UNH",
+        "direction": "long",
+        "entry_price": 359.25,
+        "units": 1,
+        "stop": 348.4725,
+        "tp": 380.805,
+        "ml_score": 0.7547
+      }
+    ],
+    "signals_summary": {
+      "buys": 6,
+      "shorts": 0,
+      "watches": 16
+    }
+  },
+  {
     "date": "2026-12-02",
     "timestamp": "2026-12-02 01:00 UTC",
     "regime": "Bearish",

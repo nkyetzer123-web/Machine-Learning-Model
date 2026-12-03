@@ -1,6 +1,6 @@
 {
   "start_capital": 1000,
-  "cash": 438.015374548824,
+  "cash": 78.76537454882401,
   "open_positions": {
     "WMT": {
       "direction": "short",
@@ -41,6 +41,16 @@
       "entry_date": "2026-11-30",
       "ml_score": 0.6868,
       "asset_type": "crypto"
+    },
+    "UNH": {
+      "direction": "long",
+      "entry_price": 359.25,
+      "units": 1,
+      "stop": 348.4725,
+      "tp": 380.805,
+      "entry_date": "2026-12-03",
+      "ml_score": 0.7547,
+      "asset_type": "stock"
     }
   },
   "closed_trades": [
@@ -998,5 +1008,5 @@
     }
   ],
   "created": "2026-05-14",
-  "last_run": "2026-12-02 01:00 UTC"
+  "last_run": "2026-12-03 06:05 UTC"
 }
