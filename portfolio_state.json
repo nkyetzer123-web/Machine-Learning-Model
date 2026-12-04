@@ -1,6 +1,6 @@
 {
   "start_capital": 1000,
-  "cash": 78.76537454882401,
+  "cash": 67.93625075373427,
   "open_positions": {
     "WMT": {
       "direction": "short",
@@ -22,26 +22,6 @@
       "ml_score": 0.2548,
       "asset_type": "stock"
     },
-    "BTC-USD": {
-      "direction": "long",
-      "entry_price": 58563.7188,
-      "units": 0.00560947,
-      "stop": 56806.8072,
-      "tp": 62077.5419,
-      "entry_date": "2026-11-30",
-      "ml_score": 0.7092,
-      "asset_type": "crypto"
-    },
-    "BNB-USD": {
-      "direction": "long",
-      "entry_price": 549.95,
-      "units": 0.39823199,
-      "stop": 533.4515,
-      "tp": 582.947,
-      "entry_date": "2026-11-30",
-      "ml_score": 0.6868,
-      "asset_type": "crypto"
-    },
     "UNH": {
       "direction": "long",
       "entry_price": 359.25,
@@ -50,6 +30,26 @@
       "tp": 380.805,
       "entry_date": "2026-12-03",
       "ml_score": 0.7547,
+      "asset_type": "stock"
+    },
+    "JPM": {
+      "direction": "long",
+      "entry_price": 320.91,
+      "units": 1,
+      "stop": 311.2827,
+      "tp": 340.1646,
+      "entry_date": "2026-12-04",
+      "ml_score": 0.7916,
+      "asset_type": "stock"
+    },
+    "CRM": {
+      "direction": "long",
+      "entry_price": 182.88,
+      "units": 1,
+      "stop": 177.3936,
+      "tp": 193.8528,
+      "entry_date": "2026-12-04",
+      "ml_score": 0.7674,
       "asset_type": "stock"
     }
   },
@@ -1005,8 +1005,36 @@
       "return": -0.0378,
       "exit_reason": "Stop-loss",
       "ml_score": 0.1855
+    },
+    {
+      "ticker": "BTC-USD",
+      "asset_type": "crypto",
+      "direction": "long",
+      "entry_date": "2026-11-30",
+      "exit_date": "2026-12-04",
+      "entry_price": 58563.7188,
+      "exit_price": 51883.2188,
+      "units": 0.00560947,
+      "pnl": -37.47,
+      "return": -0.1141,
+      "exit_reason": "Stop-loss",
+      "ml_score": 0.7092
+    },
+    {
+      "ticker": "BNB-USD",
+      "asset_type": "crypto",
+      "direction": "long",
+      "entry_date": "2026-11-30",
+      "exit_date": "2026-12-04",
+      "entry_price": 549.95,
+      "exit_price": 507.05,
+      "units": 0.39823199,
+      "pnl": -17.08,
+      "return": -0.078,
+      "exit_reason": "Stop-loss",
+      "ml_score": 0.6868
     }
   ],
   "created": "2026-05-14",
-  "last_run": "2026-12-03 06:05 UTC"
+  "last_run": "2026-12-04 14:14 UTC"
 }
