@@ -1,6 +1,6 @@
 {
   "start_capital": 1000,
-  "cash": 67.93625075373427,
+  "cash": 376.1262531951405,
   "open_positions": {
     "WMT": {
       "direction": "short",
@@ -32,16 +32,6 @@
       "ml_score": 0.7547,
       "asset_type": "stock"
     },
-    "JPM": {
-      "direction": "long",
-      "entry_price": 320.91,
-      "units": 1,
-      "stop": 311.2827,
-      "tp": 340.1646,
-      "entry_date": "2026-12-04",
-      "ml_score": 0.7916,
-      "asset_type": "stock"
-    },
     "CRM": {
       "direction": "long",
       "entry_price": 182.88,
@@ -51,6 +41,16 @@
       "entry_date": "2026-12-04",
       "ml_score": 0.7674,
       "asset_type": "stock"
+    },
+    "VUSA.L": {
+      "direction": "short",
+      "entry_price": 105.2325,
+      "units": 1,
+      "stop": 108.3895,
+      "tp": 98.9185,
+      "entry_date": "2026-12-08",
+      "ml_score": 0.1526,
+      "asset_type": "etf"
     }
   },
   "closed_trades": [
@@ -1033,8 +1033,22 @@
       "return": -0.078,
       "exit_reason": "Stop-loss",
       "ml_score": 0.6868
+    },
+    {
+      "ticker": "JPM",
+      "asset_type": "stock",
+      "direction": "long",
+      "entry_date": "2026-12-04",
+      "exit_date": "2026-12-08",
+      "entry_price": 320.91,
+      "exit_price": 308.19,
+      "units": 1,
+      "pnl": -12.72,
+      "return": -0.0396,
+      "exit_reason": "Stop-loss",
+      "ml_score": 0.7916
     }
   ],
   "created": "2026-05-14",
-  "last_run": "2026-12-07 18:17 UTC"
+  "last_run": "2026-12-08 17:34 UTC"
 }

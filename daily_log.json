@@ -1,5 +1,94 @@
 [
   {
+    "date": "2026-12-08",
+    "timestamp": "2026-12-08 17:34 UTC",
+    "regime": "Bearish",
+    "portfolio_value": 931.87,
+    "cash": 376.13,
+    "total_pnl": -68.13,
+    "open_positions": 5,
+    "win_rate": 0.3521,
+    "closed_today": [
+      {
+        "ticker": "JPM",
+        "asset_type": "stock",
+        "direction": "long",
+        "entry_date": "2026-12-04",
+        "exit_date": "2026-12-08",
+        "entry_price": 320.91,
+        "exit_price": 308.19,
+        "units": 1,
+        "pnl": -12.72,
+        "return": -0.0396,
+        "exit_reason": "Stop-loss",
+        "ml_score": 0.7916
+      }
+    ],
+    "opened_today": [
+      {
+        "ticker": "VUSA.L",
+        "direction": "short",
+        "price": 105.2325,
+        "units": 1,
+        "ml_score": 0.1526
+      }
+    ],
+    "actions": [
+      {
+        "action": "HOLD",
+        "ticker": "WMT",
+        "direction": "short",
+        "unrealised_pnl": 10.95,
+        "days_held": 14
+      },
+      {
+        "action": "HOLD",
+        "ticker": "CVX",
+        "direction": "short",
+        "unrealised_pnl": 1.85,
+        "days_held": 11
+      },
+      {
+        "action": "HOLD",
+        "ticker": "UNH",
+        "direction": "long",
+        "unrealised_pnl": 1.94,
+        "days_held": 5
+      },
+      {
+        "action": "CLOSE",
+        "ticker": "JPM",
+        "direction": "long",
+        "pnl": -12.72,
+        "return": -0.0396,
+        "exit_reason": "Stop-loss",
+        "exit_price": 308.19
+      },
+      {
+        "action": "HOLD",
+        "ticker": "CRM",
+        "direction": "long",
+        "unrealised_pnl": -1.13,
+        "days_held": 4
+      },
+      {
+        "action": "OPEN",
+        "ticker": "VUSA.L",
+        "direction": "short",
+        "entry_price": 105.2325,
+        "units": 1,
+        "stop": 108.3895,
+        "tp": 98.9185,
+        "ml_score": 0.1526
+      }
+    ],
+    "signals_summary": {
+      "buys": 0,
+      "shorts": 6,
+      "watches": 0
+    }
+  },
+  {
     "date": "2026-12-07",
     "timestamp": "2026-12-07 18:17 UTC",
     "regime": "Bearish",
