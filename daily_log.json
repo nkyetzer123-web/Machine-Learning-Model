@@ -1,5 +1,94 @@
 [
   {
+    "date": "2026-12-10",
+    "timestamp": "2026-12-10 21:53 UTC",
+    "regime": "Bearish",
+    "portfolio_value": 922.92,
+    "cash": 897.16,
+    "total_pnl": -77.08,
+    "open_positions": 5,
+    "win_rate": 0.3425,
+    "closed_today": [
+      {
+        "ticker": "UNH",
+        "asset_type": "stock",
+        "direction": "long",
+        "entry_date": "2026-12-03",
+        "exit_date": "2026-12-10",
+        "entry_price": 359.25,
+        "exit_price": 346.02,
+        "units": 1,
+        "pnl": -13.23,
+        "return": -0.0368,
+        "exit_reason": "Stop-loss",
+        "ml_score": 0.7547
+      }
+    ],
+    "opened_today": [
+      {
+        "ticker": "IWDA.AS",
+        "direction": "short",
+        "price": 127.03,
+        "units": 2,
+        "ml_score": 0.217
+      }
+    ],
+    "actions": [
+      {
+        "action": "HOLD",
+        "ticker": "WMT",
+        "direction": "short",
+        "unrealised_pnl": 14.09,
+        "days_held": 16
+      },
+      {
+        "action": "HOLD",
+        "ticker": "CVX",
+        "direction": "short",
+        "unrealised_pnl": 3.97,
+        "days_held": 13
+      },
+      {
+        "action": "CLOSE",
+        "ticker": "UNH",
+        "direction": "long",
+        "pnl": -13.23,
+        "return": -0.0368,
+        "exit_reason": "Stop-loss",
+        "exit_price": 346.02
+      },
+      {
+        "action": "HOLD",
+        "ticker": "VUSA.L",
+        "direction": "short",
+        "unrealised_pnl": 0.66,
+        "days_held": 2
+      },
+      {
+        "action": "HOLD",
+        "ticker": "JNJ",
+        "direction": "short",
+        "unrealised_pnl": 7.04,
+        "days_held": 1
+      },
+      {
+        "action": "OPEN",
+        "ticker": "IWDA.AS",
+        "direction": "short",
+        "entry_price": 127.03,
+        "units": 2,
+        "stop": 130.8409,
+        "tp": 119.4082,
+        "ml_score": 0.217
+      }
+    ],
+    "signals_summary": {
+      "buys": 0,
+      "shorts": 5,
+      "watches": 0
+    }
+  },
+  {
     "date": "2026-12-09",
     "timestamp": "2026-12-09 19:52 UTC",
     "regime": "Bearish",

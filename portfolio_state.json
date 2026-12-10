@@ -1,6 +1,6 @@
 {
   "start_capital": 1000,
-  "cash": 551.1362477019765,
+  "cash": 897.1562367156483,
   "open_positions": {
     "WMT": {
       "direction": "short",
@@ -22,16 +22,6 @@
       "ml_score": 0.2548,
       "asset_type": "stock"
     },
-    "UNH": {
-      "direction": "long",
-      "entry_price": 359.25,
-      "units": 1,
-      "stop": 348.4725,
-      "tp": 380.805,
-      "entry_date": "2026-12-03",
-      "ml_score": 0.7547,
-      "asset_type": "stock"
-    },
     "VUSA.L": {
       "direction": "short",
       "entry_price": 105.2325,
@@ -51,6 +41,16 @@
       "entry_date": "2026-12-09",
       "ml_score": 0.152,
       "asset_type": "stock"
+    },
+    "IWDA.AS": {
+      "direction": "short",
+      "entry_price": 127.03,
+      "units": 2,
+      "stop": 130.8409,
+      "tp": 119.4082,
+      "entry_date": "2026-12-10",
+      "ml_score": 0.217,
+      "asset_type": "etf"
     }
   },
   "closed_trades": [
@@ -1061,8 +1061,22 @@
       "return": -0.043,
       "exit_reason": "Stop-loss",
       "ml_score": 0.7674
+    },
+    {
+      "ticker": "UNH",
+      "asset_type": "stock",
+      "direction": "long",
+      "entry_date": "2026-12-03",
+      "exit_date": "2026-12-10",
+      "entry_price": 359.25,
+      "exit_price": 346.02,
+      "units": 1,
+      "pnl": -13.23,
+      "return": -0.0368,
+      "exit_reason": "Stop-loss",
+      "ml_score": 0.7547
     }
   ],
   "created": "2026-05-14",
-  "last_run": "2026-12-09 19:52 UTC"
+  "last_run": "2026-12-10 21:53 UTC"
 }
