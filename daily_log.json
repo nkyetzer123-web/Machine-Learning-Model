@@ -1,5 +1,94 @@
 [
   {
+    "date": "2026-12-11",
+    "timestamp": "2026-12-11 22:46 UTC",
+    "regime": "Bearish",
+    "portfolio_value": 934.8,
+    "cash": 912.74,
+    "total_pnl": -65.2,
+    "open_positions": 5,
+    "win_rate": 0.3514,
+    "closed_today": [
+      {
+        "ticker": "CVX",
+        "asset_type": "stock",
+        "direction": "short",
+        "entry_date": "2026-11-27",
+        "exit_date": "2026-12-11",
+        "entry_price": 214.05,
+        "exit_price": 198.47,
+        "units": 1,
+        "pnl": 15.58,
+        "return": 0.0728,
+        "exit_reason": "Take-profit",
+        "ml_score": 0.2548
+      }
+    ],
+    "opened_today": [
+      {
+        "ticker": "CVX",
+        "direction": "short",
+        "price": 198.47,
+        "units": 1,
+        "ml_score": 0.2282
+      }
+    ],
+    "actions": [
+      {
+        "action": "HOLD",
+        "ticker": "WMT",
+        "direction": "short",
+        "unrealised_pnl": 14.99,
+        "days_held": 17
+      },
+      {
+        "action": "CLOSE",
+        "ticker": "CVX",
+        "direction": "short",
+        "pnl": 15.58,
+        "return": 0.0728,
+        "exit_reason": "Take-profit",
+        "exit_price": 198.47
+      },
+      {
+        "action": "HOLD",
+        "ticker": "VUSA.L",
+        "direction": "short",
+        "unrealised_pnl": 0.62,
+        "days_held": 3
+      },
+      {
+        "action": "HOLD",
+        "ticker": "JNJ",
+        "direction": "short",
+        "unrealised_pnl": 5.75,
+        "days_held": 2
+      },
+      {
+        "action": "HOLD",
+        "ticker": "IWDA.AS",
+        "direction": "short",
+        "unrealised_pnl": 0.7,
+        "days_held": 1
+      },
+      {
+        "action": "OPEN",
+        "ticker": "CVX",
+        "direction": "short",
+        "entry_price": 198.47,
+        "units": 1,
+        "stop": 204.4241,
+        "tp": 186.5618,
+        "ml_score": 0.2282
+      }
+    ],
+    "signals_summary": {
+      "buys": 0,
+      "shorts": 4,
+      "watches": 0
+    }
+  },
+  {
     "date": "2026-12-10",
     "timestamp": "2026-12-10 21:53 UTC",
     "regime": "Bearish",
