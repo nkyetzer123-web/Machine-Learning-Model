@@ -1,17 +1,7 @@
 {
   "start_capital": 1000,
-  "cash": 912.7362354949453,
+  "cash": 930.866238546703,
   "open_positions": {
-    "WMT": {
-      "direction": "short",
-      "entry_price": 131.665,
-      "units": 2,
-      "stop": 135.6149,
-      "tp": 123.7651,
-      "entry_date": "2026-11-24",
-      "ml_score": 0.2105,
-      "asset_type": "stock"
-    },
     "VUSA.L": {
       "direction": "short",
       "entry_price": 105.2325,
@@ -1089,8 +1079,22 @@
       "return": 0.0728,
       "exit_reason": "Take-profit",
       "ml_score": 0.2548
+    },
+    {
+      "ticker": "WMT",
+      "asset_type": "stock",
+      "direction": "short",
+      "entry_date": "2026-11-24",
+      "exit_date": "2026-12-15",
+      "entry_price": 131.665,
+      "exit_price": 122.6,
+      "units": 2,
+      "pnl": 18.13,
+      "return": 0.0688,
+      "exit_reason": "Take-profit",
+      "ml_score": 0.2105
     }
   ],
   "created": "2026-05-14",
-  "last_run": "2026-12-11 22:46 UTC"
+  "last_run": "2026-12-15 00:18 UTC"
 }
