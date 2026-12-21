@@ -1,5 +1,87 @@
 [
   {
+    "date": "2026-12-21",
+    "timestamp": "2026-12-21 14:03 UTC",
+    "regime": "Bearish",
+    "portfolio_value": 928.02,
+    "cash": 927.4,
+    "total_pnl": -71.98,
+    "open_positions": 4,
+    "win_rate": 0.3553,
+    "closed_today": [
+      {
+        "ticker": "VUSA.L",
+        "asset_type": "etf",
+        "direction": "short",
+        "entry_date": "2026-12-08",
+        "exit_date": "2026-12-21",
+        "entry_price": 105.2325,
+        "exit_price": 108.7025,
+        "units": 1,
+        "pnl": -3.47,
+        "return": -0.033,
+        "exit_reason": "Stop-loss",
+        "ml_score": 0.1526
+      }
+    ],
+    "opened_today": [
+      {
+        "ticker": "VUSA.L",
+        "direction": "short",
+        "price": 108.7025,
+        "units": 2,
+        "ml_score": 0.2615
+      }
+    ],
+    "actions": [
+      {
+        "action": "CLOSE",
+        "ticker": "VUSA.L",
+        "direction": "short",
+        "pnl": -3.47,
+        "return": -0.033,
+        "exit_reason": "Stop-loss",
+        "exit_price": 108.7025
+      },
+      {
+        "action": "HOLD",
+        "ticker": "JNJ",
+        "direction": "short",
+        "unrealised_pnl": 10.12,
+        "days_held": 12
+      },
+      {
+        "action": "HOLD",
+        "ticker": "IWDA.AS",
+        "direction": "short",
+        "unrealised_pnl": -7.4,
+        "days_held": 11
+      },
+      {
+        "action": "HOLD",
+        "ticker": "CVX",
+        "direction": "short",
+        "unrealised_pnl": -2.1,
+        "days_held": 10
+      },
+      {
+        "action": "OPEN",
+        "ticker": "VUSA.L",
+        "direction": "short",
+        "entry_price": 108.7025,
+        "units": 2,
+        "stop": 111.9636,
+        "tp": 102.1803,
+        "ml_score": 0.2615
+      }
+    ],
+    "signals_summary": {
+      "buys": 0,
+      "shorts": 3,
+      "watches": 0
+    }
+  },
+  {
     "date": "2026-12-18",
     "timestamp": "2026-12-18 11:55 UTC",
     "regime": "Bearish",

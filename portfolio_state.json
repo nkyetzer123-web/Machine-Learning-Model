@@ -1,17 +1,7 @@
 {
   "start_capital": 1000,
-  "cash": 930.866238546703,
+  "cash": 927.3962391570545,
   "open_positions": {
-    "VUSA.L": {
-      "direction": "short",
-      "entry_price": 105.2325,
-      "units": 1,
-      "stop": 108.3895,
-      "tp": 98.9185,
-      "entry_date": "2026-12-08",
-      "ml_score": 0.1526,
-      "asset_type": "etf"
-    },
     "JNJ": {
       "direction": "short",
       "entry_price": 264.23,
@@ -41,6 +31,16 @@
       "entry_date": "2026-12-11",
       "ml_score": 0.2282,
       "asset_type": "stock"
+    },
+    "VUSA.L": {
+      "direction": "short",
+      "entry_price": 108.7025,
+      "units": 2,
+      "stop": 111.9636,
+      "tp": 102.1803,
+      "entry_date": "2026-12-21",
+      "ml_score": 0.2615,
+      "asset_type": "etf"
     }
   },
   "closed_trades": [
@@ -1093,8 +1093,22 @@
       "return": 0.0688,
       "exit_reason": "Take-profit",
       "ml_score": 0.2105
+    },
+    {
+      "ticker": "VUSA.L",
+      "asset_type": "etf",
+      "direction": "short",
+      "entry_date": "2026-12-08",
+      "exit_date": "2026-12-21",
+      "entry_price": 105.2325,
+      "exit_price": 108.7025,
+      "units": 1,
+      "pnl": -3.47,
+      "return": -0.033,
+      "exit_reason": "Stop-loss",
+      "ml_score": 0.1526
     }
   ],
   "created": "2026-05-14",
-  "last_run": "2026-12-18 11:55 UTC"
+  "last_run": "2026-12-21 14:03 UTC"
 }
