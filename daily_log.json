@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-22",
+    "timestamp": "2026-12-22 13:23 UTC",
+    "regime": "Bearish",
+    "portfolio_value": 925.87,
+    "cash": 927.4,
+    "total_pnl": -74.13,
+    "open_positions": 4,
+    "win_rate": 0.3553,
+    "closed_today": [],
+    "opened_today": [],
+    "actions": [
+      {
+        "action": "HOLD",
+        "ticker": "JNJ",
+        "direction": "short",
+        "unrealised_pnl": 9.8,
+        "days_held": 13
+      },
+      {
+        "action": "HOLD",
+        "ticker": "IWDA.AS",
+        "direction": "short",
+        "unrealised_pnl": -6.62,
+        "days_held": 12
+      },
+      {
+        "action": "HOLD",
+        "ticker": "CVX",
+        "direction": "short",
+        "unrealised_pnl": -5.82,
+        "days_held": 11
+      },
+      {
+        "action": "HOLD",
+        "ticker": "VUSA.L",
+        "direction": "short",
+        "unrealised_pnl": 1.11,
+        "days_held": 1
+      }
+    ],
+    "signals_summary": {
+      "buys": 0,
+      "shorts": 5,
+      "watches": 0
+    }
+  },
+  {
     "date": "2026-12-21",
     "timestamp": "2026-12-21 14:03 UTC",
     "regime": "Bearish",
