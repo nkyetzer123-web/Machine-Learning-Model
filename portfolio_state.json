@@ -1,6 +1,6 @@
 {
   "start_capital": 1000,
-  "cash": 927.3962391570545,
+  "cash": 919.0962538054921,
   "open_positions": {
     "JNJ": {
       "direction": "short",
@@ -11,16 +11,6 @@
       "entry_date": "2026-12-09",
       "ml_score": 0.152,
       "asset_type": "stock"
-    },
-    "IWDA.AS": {
-      "direction": "short",
-      "entry_price": 127.03,
-      "units": 2,
-      "stop": 130.8409,
-      "tp": 119.4082,
-      "entry_date": "2026-12-10",
-      "ml_score": 0.217,
-      "asset_type": "etf"
     },
     "CVX": {
       "direction": "short",
@@ -40,6 +30,16 @@
       "tp": 102.1803,
       "entry_date": "2026-12-21",
       "ml_score": 0.2615,
+      "asset_type": "etf"
+    },
+    "IWDA.AS": {
+      "direction": "short",
+      "entry_price": 131.18,
+      "units": 2,
+      "stop": 135.1154,
+      "tp": 123.3092,
+      "entry_date": "2026-12-23",
+      "ml_score": 0.2721,
       "asset_type": "etf"
     }
   },
@@ -1107,8 +1107,22 @@
       "return": -0.033,
       "exit_reason": "Stop-loss",
       "ml_score": 0.1526
+    },
+    {
+      "ticker": "IWDA.AS",
+      "asset_type": "etf",
+      "direction": "short",
+      "entry_date": "2026-12-10",
+      "exit_date": "2026-12-23",
+      "entry_price": 127.03,
+      "exit_price": 131.18,
+      "units": 2,
+      "pnl": -8.3,
+      "return": -0.0327,
+      "exit_reason": "Stop-loss",
+      "ml_score": 0.217
     }
   ],
   "created": "2026-05-14",
-  "last_run": "2026-12-22 13:23 UTC"
+  "last_run": "2026-12-23 13:00 UTC"
 }
