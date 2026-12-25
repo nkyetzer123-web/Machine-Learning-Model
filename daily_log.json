@@ -1,5 +1,70 @@
 [
   {
+    "date": "2026-12-25",
+    "timestamp": "2026-12-25 12:58 UTC",
+    "regime": "Bullish",
+    "portfolio_value": 914.5,
+    "cash": 400.05,
+    "total_pnl": -85.5,
+    "open_positions": 5,
+    "win_rate": 0.3462,
+    "closed_today": [],
+    "opened_today": [
+      {
+        "ticker": "SOL-USD",
+        "direction": "long",
+        "price": 62.23,
+        "units": 3.21429251,
+        "ml_score": 0.6737
+      }
+    ],
+    "actions": [
+      {
+        "action": "HOLD",
+        "ticker": "JNJ",
+        "direction": "short",
+        "unrealised_pnl": 6.47,
+        "days_held": 16
+      },
+      {
+        "action": "HOLD",
+        "ticker": "VUSA.L",
+        "direction": "short",
+        "unrealised_pnl": -1.79,
+        "days_held": 4
+      },
+      {
+        "action": "HOLD",
+        "ticker": "IWDA.AS",
+        "direction": "short",
+        "unrealised_pnl": -1.76,
+        "days_held": 2
+      },
+      {
+        "action": "HOLD",
+        "ticker": "JPM",
+        "direction": "long",
+        "unrealised_pnl": 2.51,
+        "days_held": 1
+      },
+      {
+        "action": "OPEN",
+        "ticker": "SOL-USD",
+        "direction": "long",
+        "entry_price": 62.23,
+        "units": 3.21429251,
+        "stop": 60.3631,
+        "tp": 65.9638,
+        "ml_score": 0.6737
+      }
+    ],
+    "signals_summary": {
+      "buys": 1,
+      "shorts": 0,
+      "watches": 15
+    }
+  },
+  {
     "date": "2026-12-24",
     "timestamp": "2026-12-24 13:08 UTC",
     "regime": "Bullish",

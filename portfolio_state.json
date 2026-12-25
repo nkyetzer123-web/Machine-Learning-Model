@@ -1,6 +1,6 @@
 {
   "start_capital": 1000,
-  "cash": 600.0762635711171,
+  "cash": 400.05084214520343,
   "open_positions": {
     "JNJ": {
       "direction": "short",
@@ -41,6 +41,16 @@
       "entry_date": "2026-12-24",
       "ml_score": 0.7745,
       "asset_type": "stock"
+    },
+    "SOL-USD": {
+      "direction": "long",
+      "entry_price": 62.23,
+      "units": 3.21429251,
+      "stop": 60.3631,
+      "tp": 65.9638,
+      "entry_date": "2026-12-25",
+      "ml_score": 0.6737,
+      "asset_type": "crypto"
     }
   },
   "closed_trades": [
@@ -1138,5 +1148,5 @@
     }
   ],
   "created": "2026-05-14",
-  "last_run": "2026-12-24 13:08 UTC"
+  "last_run": "2026-12-25 12:58 UTC"
 }
