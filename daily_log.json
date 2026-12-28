@@ -1,5 +1,94 @@
 [
   {
+    "date": "2026-12-28",
+    "timestamp": "2026-12-28 15:27 UTC",
+    "regime": "Bullish",
+    "portfolio_value": 902.7,
+    "cash": 393.17,
+    "total_pnl": -97.3,
+    "open_positions": 5,
+    "win_rate": 0.3418,
+    "closed_today": [
+      {
+        "ticker": "SOL-USD",
+        "asset_type": "crypto",
+        "direction": "long",
+        "entry_date": "2026-12-25",
+        "exit_date": "2026-12-28",
+        "entry_price": 62.23,
+        "exit_price": 59.02,
+        "units": 3.21429251,
+        "pnl": -10.32,
+        "return": -0.0516,
+        "exit_reason": "Stop-loss",
+        "ml_score": 0.6737
+      }
+    ],
+    "opened_today": [
+      {
+        "ticker": "BTC-USD",
+        "direction": "long",
+        "price": 48668.7891,
+        "units": 0.00403926,
+        "ml_score": 0.7117
+      }
+    ],
+    "actions": [
+      {
+        "action": "HOLD",
+        "ticker": "JNJ",
+        "direction": "short",
+        "unrealised_pnl": 5.33,
+        "days_held": 19
+      },
+      {
+        "action": "HOLD",
+        "ticker": "VUSA.L",
+        "direction": "short",
+        "unrealised_pnl": -1.79,
+        "days_held": 7
+      },
+      {
+        "action": "HOLD",
+        "ticker": "IWDA.AS",
+        "direction": "short",
+        "unrealised_pnl": -1.76,
+        "days_held": 5
+      },
+      {
+        "action": "HOLD",
+        "ticker": "JPM",
+        "direction": "long",
+        "unrealised_pnl": 2.16,
+        "days_held": 4
+      },
+      {
+        "action": "CLOSE",
+        "ticker": "SOL-USD",
+        "direction": "long",
+        "pnl": -10.32,
+        "return": -0.0516,
+        "exit_reason": "Stop-loss",
+        "exit_price": 59.02
+      },
+      {
+        "action": "OPEN",
+        "ticker": "BTC-USD",
+        "direction": "long",
+        "entry_price": 48668.7891,
+        "units": 0.00403926,
+        "stop": 47208.7254,
+        "tp": 51588.9164,
+        "ml_score": 0.7117
+      }
+    ],
+    "signals_summary": {
+      "buys": 1,
+      "shorts": 0,
+      "watches": 14
+    }
+  },
+  {
     "date": "2026-12-25",
     "timestamp": "2026-12-25 12:58 UTC",
     "regime": "Bullish",

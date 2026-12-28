@@ -1,6 +1,6 @@
 {
   "start_capital": 1000,
-  "cash": 400.05084214520343,
+  "cash": 393.172494648196,
   "open_positions": {
     "JNJ": {
       "direction": "short",
@@ -42,14 +42,14 @@
       "ml_score": 0.7745,
       "asset_type": "stock"
     },
-    "SOL-USD": {
+    "BTC-USD": {
       "direction": "long",
-      "entry_price": 62.23,
-      "units": 3.21429251,
-      "stop": 60.3631,
-      "tp": 65.9638,
-      "entry_date": "2026-12-25",
-      "ml_score": 0.6737,
+      "entry_price": 48668.7891,
+      "units": 0.00403926,
+      "stop": 47208.7254,
+      "tp": 51588.9164,
+      "entry_date": "2026-12-28",
+      "ml_score": 0.7117,
       "asset_type": "crypto"
     }
   },
@@ -1145,8 +1145,22 @@
       "return": -0.0505,
       "exit_reason": "Stop-loss",
       "ml_score": 0.2282
+    },
+    {
+      "ticker": "SOL-USD",
+      "asset_type": "crypto",
+      "direction": "long",
+      "entry_date": "2026-12-25",
+      "exit_date": "2026-12-28",
+      "entry_price": 62.23,
+      "exit_price": 59.02,
+      "units": 3.21429251,
+      "pnl": -10.32,
+      "return": -0.0516,
+      "exit_reason": "Stop-loss",
+      "ml_score": 0.6737
     }
   ],
   "created": "2026-05-14",
-  "last_run": "2026-12-25 12:58 UTC"
+  "last_run": "2026-12-28 15:27 UTC"
 }
