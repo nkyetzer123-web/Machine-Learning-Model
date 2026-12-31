@@ -41,6 +41,16 @@
       "entry_date": "2026-12-28",
       "ml_score": 0.7117,
       "asset_type": "crypto"
+    },
+    "JNJ": {
+      "direction": "short",
+      "entry_price": 257.93,
+      "units": 1,
+      "stop": 265.6679,
+      "tp": 242.4542,
+      "entry_date": "2026-12-31",
+      "ml_score": 0.1839,
+      "asset_type": "stock"
     }
   },
   "closed_trades": [
@@ -1166,5 +1176,5 @@
     }
   ],
   "created": "2026-05-14",
-  "last_run": "2026-12-30 13:34 UTC"
+  "last_run": "2026-12-31 13:49 UTC"
 }

@@ -1,5 +1,70 @@
 [
   {
+    "date": "2026-12-31",
+    "timestamp": "2026-12-31 13:49 UTC",
+    "regime": "Bearish",
+    "portfolio_value": 910.63,
+    "cash": 398.27,
+    "total_pnl": -89.37,
+    "open_positions": 5,
+    "win_rate": 0.35,
+    "closed_today": [],
+    "opened_today": [
+      {
+        "ticker": "JNJ",
+        "direction": "short",
+        "price": 257.93,
+        "units": 1,
+        "ml_score": 0.1839
+      }
+    ],
+    "actions": [
+      {
+        "action": "HOLD",
+        "ticker": "VUSA.L",
+        "direction": "short",
+        "unrealised_pnl": -0.11,
+        "days_held": 10
+      },
+      {
+        "action": "HOLD",
+        "ticker": "IWDA.AS",
+        "direction": "short",
+        "unrealised_pnl": -1.34,
+        "days_held": 8
+      },
+      {
+        "action": "HOLD",
+        "ticker": "JPM",
+        "direction": "long",
+        "unrealised_pnl": -0.77,
+        "days_held": 7
+      },
+      {
+        "action": "HOLD",
+        "ticker": "BTC-USD",
+        "direction": "long",
+        "unrealised_pnl": 9.0,
+        "days_held": 3
+      },
+      {
+        "action": "OPEN",
+        "ticker": "JNJ",
+        "direction": "short",
+        "entry_price": 257.93,
+        "units": 1,
+        "stop": 265.6679,
+        "tp": 242.4542,
+        "ml_score": 0.1839
+      }
+    ],
+    "signals_summary": {
+      "buys": 0,
+      "shorts": 7,
+      "watches": 0
+    }
+  },
+  {
     "date": "2026-12-30",
     "timestamp": "2026-12-30 13:34 UTC",
     "regime": "Bullish",
